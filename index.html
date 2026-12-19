@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="陈韵韵的个人作品集：专业工程与 XR、AI 与个人成长、生活决策工具、互动叙事与内容。"
+      content="陈韵韵的个人作品集：日常工具、专业工程与 XR、AI 与个人成长、互动叙事与内容。"
     />
     <title>陈韵韵｜规划型构建者</title>
     <link rel="stylesheet" href="styles.css" />
@@ -27,7 +27,7 @@
     <main>
       <section class="editorial-hero wrap" aria-labelledby="intro-title">
         <div class="hero-main">
-          <p class="hero-context">核工程与核技术 × 数学与应用数学</p>
+          <p class="hero-context">数学与应用数学 · AI 与系统构建</p>
           <h1 id="intro-title">陈韵韵</h1>
           <p class="hero-statement">把想法做成<br />可以使用的系统。</p>
           <p class="hero-intro">中山大学本科生。关注 AI Agent 与系统架构，也在用 Unity XR 和 AI 协作开发，把专业问题与日常想法变成可体验的作品。</p>
@@ -41,20 +41,58 @@
           <p>装置透视 / 部件解构 / 诊断图表</p>
         </a>
       </section>
-      <div class="manifesto"><div class="wrap"><p>从一个问题开始，<br class="mobile-break" />让每一次构建都有下一步。</p><a href="#work">探索六个项目 <span aria-hidden="true">↓</span></a></div></div>
+      <div class="manifesto"><div class="wrap"><p>从一个问题开始，<br class="mobile-break" />让每一次构建都有下一步。</p><a href="#work">浏览精选作品 <span aria-hidden="true">↓</span></a></div></div>
 
       <section class="section wrap" id="work" aria-labelledby="work-title">
         <div class="mag-head">
           <span class="folio">作品索引</span>
           <h2 id="work-title">四个方向，<br />持续构建。</h2>
-          <p>这里收录六个项目：有专业工程探索，也有从自己生活里长出来的小工具。点击分类快速浏览，或进入项目了解具体实现。</p>
+          <p>先试用已经上线的工具，再看项目案例。在线产品、浏览器原型和开发中的项目都标明了当前状态。</p>
         </div>
         <nav class="project-index" aria-label="按项目方向浏览">
+          <a href="#everyday" data-category="everyday">日常工具 <small>2</small></a>
           <a href="#engineering" data-category="engineering">专业工程与 XR <small>1</small></a>
-          <a href="#ai-growth" data-category="ai-growth">AI 与个人成长 <small>3</small></a>
-          <a href="#everyday" data-category="everyday">生活决策工具 <small>1</small></a>
+          <a href="#ai-growth" data-category="ai-growth">AI 与个人成长 <small>2</small></a>
           <a href="#storytelling" data-category="storytelling">互动叙事与内容 <small>1</small></a>
         </nav>
+
+        <section class="project-group" id="everyday" aria-labelledby="everyday-title">
+          <header class="group-heading">
+            <span class="folio">日常问题</span>
+            <h3 id="everyday-title">日常工具</h3>
+            <p>从学法语和买东西这样的小场景出发，设计能日常使用的工具。</p>
+          </header>
+          <div class="group-projects growth-projects">
+            <a class="story story-lexis" href="/lexis-fr/">
+              <figure class="lexis-visual" aria-hidden="true">
+                <span class="visual-caption">LE FRANÇAIS PAR L’ANGLAIS</span>
+                <strong>Lexis FR</strong>
+                <div class="lexis-sample"><span lang="fr">apprendre</span><span lang="en">to learn</span></div>
+              </figure>
+              <div>
+                <small>离线优先的法语学习工具</small>
+                <h4>Lexis FR</h4>
+                <p>用英语作桥梁学法语。内置分组词书、收藏复习和动词变位练习，可以按时态选择练习。</p>
+                <div class="story-footer">
+                  <span class="project-status">已上线 · 可在手机上使用</span>
+                  <b><span>打开法语学习工具</span><span class="story-arrow" aria-hidden="true">↗</span></b>
+                </div>
+              </div>
+            </a>
+            <a class="story story-spend" href="projects/spend-decision/">
+              <figure><img src="assets/spend-cover.png" alt="我想花钱消费决策工具界面" loading="lazy" /></figure>
+              <div>
+                <small>消费决策与轻社交</small>
+                <h4>我想花钱</h4>
+                <p>发布想买的东西，邀请朋友投票，再用购买后记回答「真香还是踩坑」。让一次购物变成有始有终的决策闭环。</p>
+                <div class="story-footer">
+                  <span class="project-status">小程序原型 · 浏览器本地演示</span>
+                  <b><span>打开产品案例与演示</span><span class="story-arrow" aria-hidden="true">→</span></b>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
 
         <section class="project-group" id="engineering" aria-labelledby="engineering-title">
           <header class="group-heading">
@@ -70,7 +108,7 @@
                 <h4>智探新能</h4>
                 <p>聚变托卡马克 VR 系统。通过装置透视、部件解构、诊断图表和异常反馈，连接科学数据与空间理解。</p>
                 <div class="story-footer">
-                  <span class="project-status">项目案例 · 公开交互脚本</span>
+                  <span class="project-status">Unity XR · 项目案例</span>
                   <b><span>查看我的系统工作</span><span class="story-arrow" aria-hidden="true">→</span></b>
                 </div>
               </div>
@@ -85,7 +123,7 @@
             <p>从记录行动，到练习成长，再到推进一个模糊的想法。</p>
           </header>
           <div class="group-projects growth-projects">
-            <a class="story story-growlab" href="https://github.com/CYY-0217/growlab" target="_blank" rel="noopener noreferrer">
+            <a class="story story-growlab" href="projects/growlab/">
               <figure class="growth-visual" aria-hidden="true">
                 <span class="visual-caption">个人成长实验室</span>
                 <strong>GrowLab</strong>
@@ -99,12 +137,12 @@
                 <h4>GrowLab</h4>
                 <p>在情境剧场里练习，在现实小实验中验证。把规划、自律、探索与成长档案连成一条行动闭环。</p>
                 <div class="story-footer">
-                  <span class="project-status">本地应用 · 公开源代码</span>
-                  <b><span>查看个人成长实验室</span><span class="story-arrow" aria-hidden="true">↗</span></b>
+                  <span class="project-status">早期探索 · 案例回顾</span>
+                  <b><span>查看项目案例</span><span class="story-arrow" aria-hidden="true">→</span></b>
                 </div>
               </div>
             </a>
-            <a class="story story-incubator" href="https://github.com/CYY-0217/idea-incubator" target="_blank" rel="noopener noreferrer">
+            <a class="story story-incubator" href="projects/idea-incubator/">
               <figure class="idea-visual" aria-hidden="true">
                 <span class="visual-caption">想法孵化器</span>
                 <strong>一个念头，<br />慢慢成形。</strong>
@@ -115,43 +153,8 @@
                 <h4>Idea Incubator</h4>
                 <p>把关键词、想法与对话展开为结构化方案。通过 AI 追问、演化时间线、看板和图谱，让想法有迹可循。</p>
                 <div class="story-footer">
-                  <span class="project-status">PC 本地应用 · V1.1</span>
-                  <b><span>查看想法孵化器</span><span class="story-arrow" aria-hidden="true">↗</span></b>
-                </div>
-              </div>
-            </a>
-            <a class="story story-discipline story-compact" href="projects/discipline/">
-              <figure class="number-visual" aria-hidden="true"><span>50</span><small>天</small></figure>
-              <div>
-                <small>GrowLab 的早期探索</small>
-                <h4>50 Day Discipline</h4>
-                <p>一个以 50 天为周期的习惯打卡器：每日行动、专注计时与复盘。它是 GrowLab 的前身，保留从轻量工具走向成长 Agent 的探索起点。</p>
-                <div class="story-footer">
-                  <span class="project-status">早期原型 · 单页网页</span>
-                  <b><span>查看早期自律实验</span><span class="story-arrow" aria-hidden="true">→</span></b>
-                </div>
-              </div>
-            </a>
-          </div>
-          <p class="evolution-note"><span>项目演进</span>50 Day Discipline <i>→</i> GrowLab：从记录每天做了什么，到练习、行动与回访复盘。</p>
-        </section>
-
-        <section class="project-group" id="everyday" aria-labelledby="everyday-title">
-          <header class="group-heading">
-            <span class="folio">日常问题</span>
-            <h3 id="everyday-title">生活决策工具</h3>
-            <p>把日常选择中的犹豫，转化为有反馈的决策流程。</p>
-          </header>
-          <div class="group-projects">
-            <a class="story story-spend story-wide" href="projects/spend-decision/">
-              <figure><img src="assets/spend-cover.png" alt="我想花钱消费决策工具界面" loading="lazy" /></figure>
-              <div>
-                <small>消费决策与轻社交</small>
-                <h4>我想花钱</h4>
-                <p>发布想买的东西，邀请朋友投票，再用购买后记回答「真香还是踩坑」。让一次购物变成有始有终的决策闭环。</p>
-                <div class="story-footer">
-                  <span class="project-status">小程序原型 · 浏览器本地演示</span>
-                  <b><span>打开产品案例与演示</span><span class="story-arrow" aria-hidden="true">→</span></b>
+                  <span class="project-status">本地原型 · 继续迭代</span>
+                  <b><span>查看原型案例</span><span class="story-arrow" aria-hidden="true">→</span></b>
                 </div>
               </div>
             </a>
@@ -249,8 +252,7 @@
             <article>
               <b>下一步计划</b>
               <p>
-                完善聚变项目实机证据；把“我想花钱”从本地原型推进到多用户版本；持续沉淀可复用的
-                Agent 工作流。
+                继续打磨 Idea Incubator 的想法展开与回顾流程；先用一条项目交接流程验证「接着做」，再决定哪些功能值得做成多人版本。
               </p>
             </article>
             <article>

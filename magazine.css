@@ -101,6 +101,13 @@ html { scroll-padding-top: 165px; }
 .story-wide figure { min-height: 326px; }
 .story-fusion figure { padding: 18px; background: #e7e6e1; }
 .story-fusion figure img { object-fit: contain; border-radius: 0; background: #fff; }
+/* Illustrated word card, not a screenshot of the app. */
+.story-lexis { background: #e9e2e7; }
+.lexis-visual { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: var(--card-inset); background: #574d66; color: #faf7f6; }
+.lexis-visual > strong { font: 700 clamp(30px, 4vw, 48px)/1.08 Georgia, serif; }
+.lexis-sample { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; border-top: 1px solid #b9aec4; padding-top: 10px; }
+.lexis-sample span:first-child { font: italic 20px/1.35 Georgia, serif; }
+.lexis-sample span:last-child { font-size: 12px; color: #eee4f2; }
 .story-spend figure { background: #dfe5e8; }
 .story-spend > div { background: #e4e8ea; }
 .story-travel figure { background: #dce3dc; }
